@@ -1,7 +1,9 @@
 # VibeCheck — Cyber-Audit Control Tower
 
 An AI-powered, purpose-aware website auditing platform built with Next.js, TypeScript, and Google Gemini. VibeCheck evaluates live URLs and raw source code across five weighted dimensions—**Security**, **Color Psychology**, **UI/UX**, **Backend/Performance**, and **Scalability**—generating actionable remediation fixes and real-world attack scenarios.
-LIVE LINK ~ https://vibe-check-site.netlify.app/
+
+
+LIVE LINK ~ https://vibecheck-self-eight.vercel.app/
 
 ## Key Features
 
